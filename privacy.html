@@ -13,7 +13,7 @@
 <p class="muted">Effective 2 January 2027</p>
 
 <p>ReTaste is a personal food diary for Android. It is run by Vishaal Varshan, operating as ReTaste ("we"), who is responsible for the personal data described here.</p>
-<p>ReTaste has no ads and no analytics or tracking tools. We do not sell your data. Your journal is private to your account unless you share something from it.</p>
+<p>ReTaste has no ads and no advertising or usage-analytics tools. It sends <a href="#crash">crash reports</a> so we can fix problems, which you can turn off. We do not sell your data. Your journal is private to your account unless you share something from it.</p>
 
 <h2>What we collect and why</h2>
 <ul>
@@ -22,6 +22,7 @@
 <li><strong>Photos you add.</strong> ReTaste makes a smaller copy of each photo you choose or take. The copy leaves out hidden details such as the location where the photo was taken. The app does not read the rest of your gallery.</li>
 <li><strong>Location, only while you use the app.</strong> If you allow it, the app reads your position to find places near you and pin new ones. It does not track you in the background. We keep only the position of places you save. You can refuse and place the pin yourself.</li>
 <li><strong>Your consent.</strong> We record which notice you accepted, in which language and when, including your confirmation that you are 18 or older.</li>
+<li id="crash"><strong>Crash reports, unless you turn them off.</strong> If the app crashes or cannot sync, it sends Google Firebase Crashlytics the type of error, where in the app it happened, the time, the app version and details of your phone, such as its model, Android version, memory, storage, screen orientation and whether it is rooted. It also records when the app is opened, so we can tell how often it crashes. Reports carry random IDs for your installation and session. They do not include your name, email, journal or the text of error messages. Sending starts after you accept the consent screen that mentions it, and you can stop it in Profile → Advanced.</li>
 <li><strong>Technical records.</strong> We count map requests per account per day to stay within usage limits. Our hosting provider also handles details such as your IP address, device or app type and sign-in times to run and secure the service.</li>
 </ul>
 <p>Settings such as your chosen theme stay on your phone.</p>
@@ -40,11 +41,12 @@
 <p>You can turn the switch off at any time before deleting your account. After deletion we cannot tell which entries were yours, so we cannot remove them.</p>
 
 <h2>Our legal basis</h2>
-<p>We process this data with the consent you give in the app before anything is uploaded from your journal. You can withdraw it at any time in Profile → Manage consent. ReTaste cannot keep your journal without this data, so withdrawing consent deletes your account and journal and keeps no copy. Keeping anonymous food data for training is separate and optional: it is on unless you turn it off.</p>
+<p>We process this data with the consent you give in the app before anything is uploaded from your journal. You can withdraw it at any time in Profile → Manage consent. ReTaste cannot keep your journal without this data, so withdrawing consent deletes your account and journal and keeps no copy. Keeping anonymous food data for training is separate and optional: it is on unless you turn it off. Crash reports are also on unless you turn them off, and the consent screen tells you about them first.</p>
 
 <h2>Who else receives data</h2>
 <ul>
 <li><strong>Supabase</strong> hosts our accounts, database, photos and server functions. The database and photos are stored in Mumbai, India. Supabase and its suppliers may process some technical data in other countries.</li>
+<li><strong>Google Firebase</strong> receives the crash reports described above and may process them outside India. <a href="https://firebase.google.com/support/privacy">Firebase's privacy information</a> applies.</li>
 <li><strong>Ola Maps</strong> provides place search, addresses and map pictures. It receives your search text and the relevant map position, which can be your current position. Requests go through our server, and we do not send Ola Maps your name, email or account ID.</li>
 <li><strong>Google</strong> handles sign-in and helps your phone work out its position. If you open a place in Google Maps or paste a Google Maps link, Google receives that request. <a href="https://policies.google.com/privacy">Google's privacy policy</a> applies.</li>
 <li><strong>Apps and people you share with.</strong> A shared card can show your name, the place, photos, dishes, ratings and prices, and the message can include a map link. You see the card before you send it. We cannot take back what you have shared.</li>
@@ -56,6 +58,7 @@
 <li><strong>Your account and journal</strong> are kept until you delete your account.</li>
 <li><strong>Single entries you delete</strong> disappear from the app, and their photo files are removed from our server at the next successful sync. The text of a synced entry stays on our server, marked as deleted, until you delete your account. This lets your other devices know to remove it.</li>
 <li><strong>When you delete your account,</strong> your sign-in record, journal, photos and consent records are deleted from our live systems. The one exception is the <a href="#training">anonymous copy</a>, which is made unless you turned it off.</li>
+<li><strong>Crash reports</strong> are kept by Firebase for 90 days before it starts removing them. They are not linked to your account, so deleting your account does not remove them.</li>
 <li><strong>Daily map request counts</strong> remain after that, labelled with a random account ID. They contain no name, email, search text or location.</li>
 <li><strong>Provider logs and backups</strong> may remain for a limited time under our hosting provider's own schedule.</li>
 </ul>
@@ -68,6 +71,7 @@
 <li><strong>Delete everything</strong> with Profile → Delete account &amp; data. See <a href="delete-account.html">the full steps</a>.</li>
 <li><strong>Withdraw consent</strong> in Profile → Manage consent.</li>
 <li><strong>Choose whether anonymous food data is kept</strong> in Profile → Advanced.</li>
+<li><strong>Turn off crash reports</strong> in Profile → Advanced.</li>
 <li><strong>Turn off location</strong> in your phone's settings.</li>
 </ul>
 <p>Depending on the law that applies to you, including India's Digital Personal Data Protection Act, 2023, you may also have the right to ask what data we hold, to nominate someone to act for you, to have a grievance answered, and to complain to the Data Protection Board of India.</p>
